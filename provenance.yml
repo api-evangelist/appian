@@ -9,26 +9,26 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   arazzo/appian-deployment-status-and-log-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/appian-export-application-package-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/appian-export-full-application-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/appian-import-deployment-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/appian-inspect-package-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/appian-inspect-then-import-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/appian-resolve-and-export-named-package-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   authentication/appian-authentication.yml:
     method: derived
     evidence: declared in the artifact
@@ -179,6 +179,9 @@ artifacts:
   heartbeat/2026-12-04.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-18.yml:
+    method: unknown
+    evidence: no authorship recorded
   hosts/appian-hosts.yml:
     method: derived
     evidence: declared in the artifact
@@ -195,11 +198,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/appian-deployment-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appian-deployment-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appian-deploymentrequest-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -210,8 +213,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/appian-export-deployment-result-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appian-exportconfiguration-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -219,8 +222,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/appian-import-deployment-result-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appian-importconfiguration-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -231,14 +234,14 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/appian-inspection-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appian-inspection-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appian-inspection-result-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appian-inspectionerror-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -258,8 +261,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/appian-package-list-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appian-package-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -377,6 +380,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -441,6 +447,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   llms/appian-llms-provenance.yml:
